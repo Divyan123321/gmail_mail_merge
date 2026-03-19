@@ -1,0 +1,10 @@
+Hi {name},
+
+I came across {brokerage} and wanted to reach out.
+
+If useful, I can share a short idea specific to {city} and your website ({website}).
+
+If you prefer not to receive this, reply with "unsubscribe" and I will remove you.
+
+Best regards,
+Your Name

@@ -1,0 +1,3 @@
+pid=16392
+log=C:\CODE\gmail_mail_merge\state\run_150_20260317_191346.log
+started=2026-03-17T19:13:46.5059641+05:30

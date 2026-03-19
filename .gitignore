@@ -1,0 +1,6 @@
+.env
+accounts.csv
+.venv/
+__pycache__/
+*.pyc
+state/sent_log.csv

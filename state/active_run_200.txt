@@ -1,0 +1,5 @@
+pid=35120
+out=C:\CODE\gmail_mail_merge\state\run_200_20260318_012246.out.log
+err=C:\CODE\gmail_mail_merge\state\run_200_20260318_012246.err.log
+started_utc=
+baseline_sent=305
